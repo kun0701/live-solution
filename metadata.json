@@ -1,0 +1,7 @@
+{
+  "name": "live solution",
+  "description": "一个实时AI助手，监控您的屏幕共享，自动检测学术问题，并在您滚动时提供即时解答和说明。",
+  "requestFramePermissions": [
+    "display-capture"
+  ]
+}
